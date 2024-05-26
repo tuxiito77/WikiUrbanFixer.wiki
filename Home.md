@@ -144,7 +144,7 @@ o	Denunciar Problema: Haz clic en el botón para reportar un nuevo problema.
 
 # Pantalla de Denuncias Favoritas
 La pantalla de Denuncias Favoritas permite a los usuarios y administradores ver y gestionar las denuncias marcadas como favoritas.
-Acceso a la Pantalla de Denuncias Favoritas
+Acceso a la Pantalla de Denuncias Favoritas.
 Para acceder a esta pantalla, selecciona la opción Denuncias Favoritas en el menú principal.
 Componentes de la Pantalla de Denuncias Favoritas
 1.	Bienvenida: Mensaje de bienvenida a la pantalla de Usuarios.
@@ -162,11 +162,12 @@ Pasos para Gestionar Denuncias Favoritas
 2.	Navega a Opciones Adicionales:
 o	Denunciar Problema: Haz clic en el botón para reportar un nuevo problema.
 o	Estado de Denuncias: Haz clic en el botón para ver el estado de todas las denuncias.
-Pantalla de Administración
+
+# Pantalla de Administración
 La pantalla de Administración está diseñada para los administradores del sistema, proporcionando herramientas para gestionar las denuncias pendientes.
-Acceso a la Pantalla de Administración
+# Acceso a la Pantalla de Administración
 Para acceder a esta pantalla, inicia sesión como administrador y selecciona la opción correspondiente en el menú principal.
-Componentes de la Pantalla de Administración
+# Componentes de la Pantalla de Administración
 1.	Bienvenida: Mensaje de bienvenida a la pantalla de administradores.
 2.	Ajustes Administrador: Botón que permite acceder a la configuración del administrador.
 3.	Denuncias pendientes de autorizar:
@@ -185,7 +186,7 @@ o	Autorizar: Aprueba la denuncia seleccionada.
 6.	Otras Funcionalidades:
 o	Denuncias Favoritas: Permite ver las denuncias marcadas como favoritas.
 o	Denunciar Problema: Permite iniciar una nueva denuncia desde la perspectiva administrativa.
-Pasos para Gestionar Denuncias Pendientes
+# Pasos para Gestionar Denuncias Pendientes
 1.	Revisar Denuncias: Consulta la tabla para ver las denuncias pendientes.
 2.	Filtrar Denuncias:
 o	Selecciona una categoría o introduce un código postal en el campo de búsqueda.
@@ -196,7 +197,7 @@ o	Autorizar: Haz clic en Autorizar para aprobar la denuncia seleccionada.
 4.	Acceder a Otras Funcionalidades:
 o	Denuncias Favoritas: Haz clic en Denuncias Favoritas para ver las denuncias marcadas como favoritas.
 o	Denunciar Problema: Haz clic en Denunciar Problema para iniciar una nueva denuncia.
-Ajustes de Usuario y Administrador
+# Ajustes de Usuario y Administrador
 8. Ajustes de Usuario y Administrador
 La pantalla de Ajustes de Usuario y Administrador te permite modificar tus datos personales y configurar tu cuenta en Urban Fixer.
 1.	Editar Foto: Permite cambiar la foto de perfil.
